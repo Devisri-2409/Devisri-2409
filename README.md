@@ -134,7 +134,12 @@ An AI-assisted resume analysis project focused on resume feedback, job-descripti
 ## 📈 GitHub Activity
 
 <div align="center">
-  <img src="./assets/github-activity.svg" width="100%" alt="Devi Sri's GitHub contribution activity">
+
+<img
+  src="https://github-readme-activity-graph.vercel.app/graph?username=Devisri-2409&theme=github-compact&hide_border=true&area=true"
+  width="95%"
+/>
+
 </div>
 
 ---
