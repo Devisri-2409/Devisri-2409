@@ -1,6 +1,12 @@
 <div align="center">
 
-<img src="./assets/developer.png" width="620" alt="Student developer illustration">
+<div align="center">
+  <img src="assets/devi-sri-github-welcome.gif"
+       width="700"
+       alt="Devi Sri animated welcome">
+
+  <h3>Welcome to my GitHub Universe 💜</h3>
+</div>
 
 # 👋 Hi, I'm Devi Sri
 
@@ -122,25 +128,7 @@ An AI-assisted resume analysis project focused on resume feedback, job-descripti
 
 ---
 
-## 📊 GitHub Statistics
 
-<div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Devisri-2409&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Devisri-2409&layout=compact&hide_border=true&theme=transparent" alt="Most used languages">
-</div>
-
----
-
-## 📈 GitHub Activity
-
-<div align="center">
-
-<img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=Devisri-2409&theme=github-compact&hide_border=true&area=true"
-  width="95%"
-/>
-
-</div>
 
 ---
 
