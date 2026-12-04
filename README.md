@@ -126,17 +126,6 @@ An AI-assisted resume analysis project focused on resume feedback, job-descripti
   <img src="https://img.shields.io/badge/Cloud%20%26%20Deployment-334155?style=for-the-badge" alt="Cloud and Deployment">
 </div>
 
----
-
-
-
----
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Devisri-2409&theme=flat&no-frame=true&no-bg=true&margin-w=8" width="100%" alt="GitHub achievements">
-</div>
 
 ---
 
